@@ -15,7 +15,7 @@ A continuación se recojen todos los ficheros con la documentación del proyecto
 
 - [Análisis de riesgos](https://github.com/Javi96/TMI/wiki/Documento-de-riesgos)
 - [Funcionalidades del proyecto](https://github.com/Javi96/TMI/wiki/Documento-de-funcionalidades)
-- [Tecnologías elegidas](https://github.com/Javi96/TMI/blob/master/tecnologias.md)
+- [Tecnologías elegidas](https://github.com/Javi96/TMI/wiki/Documento-de-tecnologias)
 - [Planificación temporal](https://github.com/Javi96/TMI/blob/master/planificacion.md)
 
 ## Autores
