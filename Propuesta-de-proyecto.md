@@ -14,7 +14,7 @@ Esta aplicación pretende ser una herramienta útil para aquellos usuarios conci
 A continuación se recojen todos los ficheros con la documentación del proyecto:
 
 - [Análisis de riesgos](https://github.com/Javi96/TMI/wiki/Documento-de-riesgos)
-- [Funcionalidades del proyecto](https://github.com/Javi96/TMI/blob/master/funcionalidades.md)
+- [Funcionalidades del proyecto](https://github.com/Javi96/TMI/wiki/Documento-de-funcionalidades)
 - [Tecnologías elegidas](https://github.com/Javi96/TMI/blob/master/tecnologias.md)
 - [Planificación temporal](https://github.com/Javi96/TMI/blob/master/planificacion.md)
 
