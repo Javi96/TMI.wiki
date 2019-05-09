@@ -1,5 +1,5 @@
 # Funcionalidades
-El proyecto tiene como funcionalidad principal creas listas con los ingredientes que faltan para realizar determinadas recetas en función de los que ya se posean. Para ello tenemos 2 funcionalidades básicas: 
+El proyecto tiene como funcionalidad principal crear listas con los ingredientes que faltan para realizar determinadas recetas en función de los que ya se posean. Para ello tenemos 2 funcionalidades básicas: 
 
 - **Inventariado:** mediante la realización de fotos y reconocimiento de imágenes se podrán agregar nuevos ingredientes que aparecen en las fotos a la lista de ingredientes. Se permitirá realizar fotos sucesivas para incrementar gradualmente el inventario. También se permitirá al usuario agregar, modificar y eliminar manualmente dichos ingredientes. 
 
