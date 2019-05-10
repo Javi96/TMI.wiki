@@ -49,6 +49,13 @@ Para el desarrollo vamos a utilizar las siguientes tecnologías:
 
   ![texto](https://spacy.io/vocab_stringstore-1d1c9ccd7a1cf4d168bfe4ca791e6eed.svg)
 
+- **TextRazor y Dandelion:** Para la obtención de entidades de usa sentencia en lenguaje natural.<br/>
+
+  APIs que realizan, entre otras tareas, la identificación y extracción de entidades contenidas en una cierta sentencia en lenguaje natural. Se acceden a sus funcionalidades a través de mensajes HTTP en los cuales se introduce la sentencia a analizar. 
+ 
+  Al acceder a sus funcionalidades vía HTTP, no requiere un lenguaje de programación específico para utilizarlo. Tan solo es necesario que dicho lenguaje permita, mediante una librería o su propia implementación, realizar mensajes HTTP.
+
+  Por otro lado, para que los mensajes HTTP realizados lleguen a su destino, es necesario que es sistema esté conectado a Internet de forma que, si no hay conexión a Internet, el sistema no puede acceder a los servios de estas APIs.
 
 - **OpenCV:** para análisis de imágenes y detección de objetos.<br/>
   https://opencv.org/
