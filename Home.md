@@ -13,10 +13,28 @@ Esta aplicación pretende ser una herramienta útil para aquellos usuarios conci
 
 A continuación se recojen todos los ficheros con la documentación del proyecto:
 
+### Documentación del proyecto
 - [Análisis de riesgos](https://github.com/Javi96/TMI/wiki/Documento-de-riesgos)
 - [Funcionalidades del proyecto](https://github.com/Javi96/TMI/wiki/Documento-de-funcionalidades)
 - [Tecnologías elegidas](https://github.com/Javi96/TMI/wiki/Documento-de-tecnologias)
 - [Planificación temporal](https://github.com/Javi96/TMI/wiki/Documento-de-planificacion)
+
+### Funcionamiento
+
+- [Obtención de ingredientes](https://github.com/Javi96/TMI/wiki/Obtenci%C3%B3n-de-los-ingredientes)
+- [Reconocimiento de las entidades en texto](https://github.com/Javi96/TMI/wiki/Reconocimiento-de-entidades-en-texto)
+- [Reconocimiento de objetos en imágenes](https://github.com/Javi96/TMI/wiki/Reconocimiento-de-im%C3%A1genes)
+
+### Dependencias
+
+Para ejecutar el sistema implementado, es necesario instalar los siguientes componentes:
+- [Python3](https://www.python.org/downloads/)
+- [Flask 1.0.2](https://pypi.org/project/Flask/)
+- [SpaCy 3.x](https://spacy.io/usage)
+- [difflib](https://docs.python.org/2/library/difflib.html)
+- [jsonlib](https://pypi.org/project/jsonlib/)
+
+
 
 ## Autores
 
