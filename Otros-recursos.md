@@ -1,0 +1,1 @@
+En este apartado mencionamos aquellos recursos y librerías que hemos usado para nuestro proyecto.
