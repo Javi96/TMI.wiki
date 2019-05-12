@@ -18,13 +18,16 @@ Podemos considerar que la aplicación se ha planteado para satisfacer dos funcio
 A través de la cámara de su móvil el usuario podrá tomar una imagen de su dieta y se extraerá el texto que en esta aparezca. A continuación se obtendrán los platos y se consultará en la API de Edamam los ingredientes necesarios para su preparación. Para cada ingrediente se identificará la cantidad y la unidad de medida y comparando con el inventario del usuario se generará la lista de la compra.
 
 ### Google Cloud Vision (Detect Text API)
+Este servicio de Google permite al usuario el reconocimiento de texto a través de la cámara del móvil. A través de esta función el usuario podrá escanear su dieta y la app la traducirá las imágenes a texto. A continuación se realiza un procesado para identificar los distintos paltos.
 
 ### Flask
-Para minimizar el número de llamadas a servicios externos se ha desarrollado una API utilizando Flask, la cual actúa como intermediaria.
+Para minimizar el número de llamadas a servicios externos se ha desarrollado una API utilizando Flask, la cual actúa como intermediaria. Esta API es la responsable de obtener los ingredientes necesarios para la preparación de cada plato así como de las tareas de procesado del lenguaje natural para extraer la información relevante.
 
 ### Edamam
+Es una API nutricional que utilizamos como fuente de conocimiento para la búsqueda de recetas y sus ingredientes. Para cada plato podemos encontrar varias recetas por lo que de entre todas seleccionaremos la más apropiada. A continuación se procesará la lista de ingredientes para adaptarla a un formato con el que nos resulte más sencillo trabajar.
 
 ### Spacy
+Es una librería gratuita open-source escrita en Python utilizada para tareas de procesamiento de lenguaje natural. Se utiliza durante la obtención de ingredientes para realizar extracción de entidades, es decir, aquellos términos relevantes dentro de la frase. Esto nos permite identificar el nombre de los ingredientes y su unidad de medida.
 
 ## Escaneo de los ingredientes de los que se dispone
 A través de la cámara el usuario podrá tomar fotos de los ingredientes que tiene. Para cada una de estas imágenes se identificará el contenido y el usuario podrá especificar la cantidad de la que dispone y una unidad de medida. Por cada foto se realizará una consulta que nos devolverá varias etiquetas, las cuales filtraremos a partir de un diccionario de ingredientes generado previamente mediante web scraping.
