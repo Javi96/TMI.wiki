@@ -8,6 +8,9 @@ La app ha sido desarrollada de forma nativa para dispositivos con sistema operat
 ### Room
 La base de datos que sirve como soporte para las funcionalidades se ha construído con Room. La principal ventaja que presenta esta tecnología es que nos proporciona una capa de abstracción más que SQLite a la vez que disponemos de las mismas capacidades. Otro beneficio de Room es que permite la verificación de las queries en tiempo de compilación y no necesita de constantes actualizaciones en caso de cambios en el esquema de la base de datos. La información almacenada en Room es fácilmente mapeable en objetos JSON.
 
+### Adobe Xd
+Es el editor gráfico que hemos usado para crear los assets de la aplicación. Nos decantamos por esta herramienta debido a su facilidad de uso y adaptación a nuestro proyecto al necesitar diseños simples.
+
 # Implementación de funcionalidades
 Podemos considerar que la aplicación se ha planteado para satisfacer dos funcionalidades: escaneo de un menú para la generación automática de una lista de la compra y escaneo de los ingredientes de los que se dispone el usuario.
 
